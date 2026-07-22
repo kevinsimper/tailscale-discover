@@ -1,0 +1,17 @@
+{
+  "name": "tailscale-discover",
+  "version": "0.1.0",
+  "description": "Discover Tailscale Serve endpoints on nodes you can access over Tailscale SSH",
+  "type": "module",
+  "bin": {
+    "tailscale-discover": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
